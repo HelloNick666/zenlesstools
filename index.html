@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZZZ Tools Hub — Zenless Zone Zero Codes, Events, Pull Planner & Builds</title>
+  <meta name="description" content="Fan-made Zenless Zone Zero daily toolkit: active ZZZ codes, event calendar, banner countdown, pull planner, material calculator, character builds, and team builder." />
+  <meta name="keywords" content="ZZZ codes, Zenless Zone Zero codes, ZZZ pull planner, ZZZ events, ZZZ builds, ZZZ material calculator, ZZZ team builder, ZZZ banner countdown, zenless zone zero 2.8" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://zenlesstools.online/" />
+  <meta property="og:title" content="ZZZ Tools Hub — Codes, Events, Pull Planner & Builds" />
+  <meta property="og:description" content="Track Zenless Zone Zero codes, events, banners, builds, and pull plans in one fast fan-made toolkit." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://zenlesstools.online/" />
+  <meta name="theme-color" content="#08080b" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "ZZZ Tools Hub",
+    "url": "https://zenlesstools.online/",
+    "description": "A fan-made daily toolkit for Zenless Zone Zero players: codes, events, pull planner, material calculator, and character builds.",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://zenlesstools.online/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question", "name": "Is this an official Zenless Zone Zero website?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. ZZZ Tools Hub is a fan-made project. Zenless Zone Zero, HoYoverse, and miHoYo are trademarks of their respective owners. This site provides player tools and is not affiliated with or endorsed by HoYoverse." }
+      },
+      {
+        "@type": "Question", "name": "How does the ZZZ Pull Planner work?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Enter your current Polychrome, Encrypted Master Tapes, pity count, guarantee status, and target pulls. The planner estimates whether you can reach your goal before a banner ends. This is a front-end estimate only — not official." }
+      },
+      {
+        "@type": "Question", "name": "How often are ZZZ codes updated?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Codes are checked after each version update, livestream, limited event, and official social media announcement. The page shows a 'Last updated' timestamp so you know the data is current." }
+      },
+      {
+        "@type": "Question", "name": "How can I redeem Zenless Zone Zero codes?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Open the in-game menu, go to Settings > Account > Redeem Code, enter your code, and confirm. You can also redeem via the official HoYoverse website: hoyoverse.com/gift" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="notice">Fan-made ZZZ tools hub. Not affiliated with HoYoverse, miHoYo, or Zenless Zone Zero.</div>
+
+  <header>
+    <div class="container nav">
+      <a class="logo" href="/" aria-label="ZZZ Tools Hub Home">
+        <span class="logo-mark">ZZZ</span>
+        <span>Tools Hub</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="active" href="/">Home</a>
+        <a href="/codes.html">Codes</a>
+        <a href="/events.html">Events</a>
+        <a href="/banners.html">Banners</a>
+        <a href="/tools/pull-planner.html">Pull Planner</a>
+        <a href="/characters/">Builds</a>
+        <a class="nav-cta" href="/tools/pull-planner.html">Plan Pulls</a>
+      </nav>
+      <a class="btn btn-secondary mobile-menu" href="/tools/pull-planner.html">Tools</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow"><span class="pulse"></span> Version 2.8 — Eridan Sunset</div>
+          <h1>
+            Zenless Zone Zero
+            <span class="gradient-text">codes, events &amp; pull planning</span>
+            in one place.
+          </h1>
+          <p>
+            Track active ZZZ codes, limited-time events, banner countdowns, character builds, and resource planning without digging through ten tabs every day.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="/codes.html">Get Active Codes</a>
+            <a class="btn btn-secondary" href="/tools/pull-planner.html">Open Pull Planner</a>
+            <a class="btn btn-secondary" href="/daily-checklist.html">Daily Checklist</a>
+          </div>
+          <div class="quick-stats">
+            <div class="stat"><strong>11</strong><span>Player tools</span></div>
+            <div class="stat"><strong>2.8</strong><span>Current version</span></div>
+            <div class="stat"><strong>Free</strong><span>Fan-made hub</span></div>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Current version highlight">
+          <span class="version-badge">LIVE</span>
+          <h2>Eridan Sunset</h2>
+          <p>Check current events, banner timing, new agents Promeia &amp; Lucia, rewards, and daily tasks.</p>
+          <div class="countdown" aria-label="Banner countdown" id="homeCountdown"></div>
+          <div class="reward-row">
+            <span class="chip">Promeia</span>
+            <span class="chip">Lucia</span>
+            <span class="chip">Event Rewards</span>
+            <span class="chip">Check-in Pulls</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="tools">
+      <div class="container">
+        <div class="section-head">
+          <div><h2>Daily ZZZ player toolkit</h2></div>
+          <p>Built around recurring player needs: missing rewards, wasting pulls, wrong builds, messy resource farming.</p>
+        </div>
+        <div class="grid-4">
+          <a class="card" href="/codes.html">
+            <div class="icon">🎟️</div><h3>Codes Tracker</h3><p>Active &amp; expired codes, rewards, one-click copy for fast redemption.</p>
+          </a>
+          <a class="card" href="/events.html">
+            <div class="icon">📅</div><h3>Event Calendar</h3><p>Version events, requirements, rewards, deadlines, daily notes.</p>
+          </a>
+          <a class="card" href="/tools/pull-planner.html">
+            <div class="icon">🧮</div><h3>Pull Planner</h3><p>Estimate whether your Polychrome, tapes, and pity can reach a target banner.</p>
+          </a>
+          <a class="card" href="/tools/material-calculator.html">
+            <div class="icon">📦</div><h3>Material Calculator</h3><p>Plan farming resources, Dennies, and daily stamina for leveling agents.</p>
+          </a>
+          <a class="card" href="/characters/">
+            <div class="icon">⚔️</div><h3>Build Guides</h3><p>Quick builds for agents, W-Engines, Drive Discs, stats, and teams.</p>
+          </a>
+          <a class="card" href="/tools/team-builder.html">
+            <div class="icon">👥</div><h3>Team Builder</h3><p>Build teams by element, role, and synergy. Budget and premium options.</p>
+          </a>
+          <a class="card" href="/banners.html">
+            <div class="icon">⏱️</div><h3>Banner Countdown</h3><p>Track current and upcoming limited banners with live countdown timers.</p>
+          </a>
+          <a class="card" href="/daily-checklist.html">
+            <div class="icon">✅</div><h3>Daily Checklist</h3><p>Today's tasks: codes, events, farming, and banner reminders in one view.</p>
+          </a>
+          <a class="card" href="/tier-list.html">
+            <div class="icon">🏆</div><h3>Tier List</h3><p>Agent rankings by role: DPS, Stun, Support, Anomaly, Defense.</p>
+          </a>
+          <a class="card" href="/w-engines.html">
+            <div class="icon">🔧</div><h3>W-Engines</h3><p>Database of all W-Engines with stats, effects, and best character matches.</p>
+          </a>
+          <a class="card" href="/drive-discs.html">
+            <div class="icon">💿</div><h3>Drive Discs</h3><p>Complete Drive Disc sets, stats, 2pc/4pc effects, and farming locations.</p>
+          </a>
+          <a class="card" href="/bangboo.html">
+            <div class="icon">🤖</div><h3>Bangboo</h3><p>Bangboo tier list, skills, synergies, and team recommendations.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head"><div><h2>Hot right now</h2></div><p>What players are searching for in Version 2.8.</p></div>
+        <div class="grid-3">
+          <a class="card" href="/characters/promeia-build.html">
+            <div class="avatar">🧊</div>
+            <h3>Promeia Build</h3>
+            <p>Best W-Engine, Drive Discs, stats, teams, and pull advice for the new Ice Anomaly agent.</p>
+            <div class="tags"><span class="tag tag-cyan">Ice</span><span class="tag tag-yellow">S-Rank</span><span class="tag">Anomaly</span></div>
+          </a>
+          <a class="card" href="/characters/lucia-build.html">
+            <div class="avatar">✨</div>
+            <h3>Lucia Build</h3>
+            <p>Best W-Engine, Drive Discs, teams, and support value for the new Ether Support agent.</p>
+            <div class="tags"><span class="tag tag-cyan">Ether</span><span class="tag tag-yellow">S-Rank</span><span class="tag">Support</span></div>
+          </a>
+          <a class="card" href="/events.html">
+            <div class="avatar">📋</div>
+            <h3>Operation: Save Bootopia</h3>
+            <p>Full event guide, mission walkthrough, rewards list, and daily priorities.</p>
+            <div class="tags"><span class="tag tag-green">Active</span><span class="tag">Event</span><span class="tag">Rewards</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <div class="section-head"><div><h2>FAQ</h2></div></div>
+        <div class="faq">
+          <details><summary>Is this an official ZZZ website?</summary><p>No. ZZZ Tools Hub is fan-made. Not affiliated with or endorsed by HoYoverse.</p></details>
+          <details><summary>How do I redeem ZZZ codes?</summary><p>In-game: Menu → Settings → Account → Redeem Code. Or via hoyoverse.com/gift. Works on PC, mobile, PS5, and Xbox.</p></details>
+          <details><summary>How does pity work in ZZZ?</summary><p>Soft pity at 75 pulls, hard pity at 90. 50/50 system: if your last 5★ wasn't featured, next is guaranteed. Pity carries between same-type banners.</p></details>
+          <details><summary>How often are codes updated?</summary><p>After version updates, livestreams, and announcements. Check the Last Updated timestamp.</p></details>
+          <details><summary>Is this site free?</summary><p>Yes. All tools are free. No login, no account, no payment required.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <p class="disclaimer"><strong>Fan-made project.</strong> ZZZ Tools Hub is not affiliated with HoYoverse, miHoYo, or Zenless Zone Zero. All game assets, names, and trademarks belong to their respective owners.</p>
+        <p class="last-updated">Last updated: May 7, 2026</p>
+      </div>
+      <div class="footer-links">
+        <a href="/">Home</a><a href="/codes.html">Codes</a><a href="/events.html">Events</a><a href="/tools/pull-planner.html">Pull Planner</a><a href="/characters/">Builds</a><a href="#faq">FAQ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script>initCountdown("homeCountdown", "2026-05-27T11:59:00", "Phase I Banner");</script>
+</body>
+</html>
